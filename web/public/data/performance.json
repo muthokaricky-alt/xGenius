@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T16:30:46+00:00",
+ "generated_at": "2026-11-30T17:26:29+00:00",
  "test": {
   "from": "2018-07-01",
   "to": "2026-07-01",
@@ -89,7 +89,7 @@
     "league": "austrian_bl",
     "base_rate": 1.0922,
     "elo": 1.0156,
-    "dixon_coles": 1.0114,
+    "dixon_coles": 1.0115,
     "ensemble": 1.0112,
     "ensemble_stats": 1.0112,
     "market": 0.993
@@ -143,7 +143,7 @@
     "league": "greek_super",
     "base_rate": 1.0823,
     "elo": 0.9484,
-    "dixon_coles": 0.9471,
+    "dixon_coles": 0.9472,
     "ensemble": 0.9308,
     "ensemble_stats": 0.9447,
     "market": 0.9247
@@ -230,7 +230,7 @@
    {
     "forecast": 0.1561,
     "observed": 0.156,
-    "n": 14421
+    "n": 14420
    },
    {
     "forecast": 0.2565,
@@ -240,17 +240,17 @@
    {
     "forecast": 0.3418,
     "observed": 0.3412,
-    "n": 15503
+    "n": 15504
    },
    {
     "forecast": 0.447,
-    "observed": 0.4307,
-    "n": 10247
+    "observed": 0.4306,
+    "n": 10248
    },
    {
     "forecast": 0.5474,
-    "observed": 0.5451,
-    "n": 6912
+    "observed": 0.5452,
+    "n": 6911
    },
    {
     "forecast": 0.6467,
@@ -293,8 +293,8 @@
     "key": "dixon_coles",
     "model": "Dixon-Coles",
     "note": "",
-    "log_loss": 0.9222,
-    "brier": 0.5439,
+    "log_loss": 0.9221,
+    "brier": 0.5438,
     "rps": 0.2028,
     "accuracy": 0.5714,
     "n": 378
@@ -313,38 +313,38 @@
  },
  "season": {
   "from": "2026-07-01",
-  "to": "2026-11-24",
-  "matches": 289,
+  "to": "2026-12-01",
+  "matches": 350,
   "leaderboard": [
    {
     "key": "ensemble",
     "model": "xGenius",
     "note": "",
-    "log_loss": 0.8337,
-    "brier": 0.4818,
-    "rps": 0.1703,
-    "accuracy": 0.6367,
-    "n": 289
+    "log_loss": 0.8546,
+    "brier": 0.4952,
+    "rps": 0.1734,
+    "accuracy": 0.6343,
+    "n": 350
    },
    {
     "key": "ensemble_stats",
     "model": "xGenius, stats only",
     "note": "",
-    "log_loss": 0.8414,
-    "brier": 0.4857,
-    "rps": 0.1717,
-    "accuracy": 0.6574,
-    "n": 289
+    "log_loss": 0.8585,
+    "brier": 0.4978,
+    "rps": 0.1741,
+    "accuracy": 0.6486,
+    "n": 350
    },
    {
     "key": "base_rate",
     "model": "Base rate",
     "note": "",
-    "log_loss": 1.0371,
-    "brier": 0.6276,
-    "rps": 0.2393,
-    "accuracy": 0.4671,
-    "n": 289
+    "log_loss": 1.0451,
+    "brier": 0.6326,
+    "rps": 0.2392,
+    "accuracy": 0.46,
+    "n": 350
    }
   ]
  }
