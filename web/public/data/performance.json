@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:26:29+00:00",
+ "generated_at": "2026-12-07T17:33:05+00:00",
  "test": {
   "from": "2018-07-01",
   "to": "2026-07-01",
@@ -313,38 +313,38 @@
  },
  "season": {
   "from": "2026-07-01",
-  "to": "2026-12-01",
-  "matches": 350,
+  "to": "2026-12-08",
+  "matches": 363,
   "leaderboard": [
    {
     "key": "ensemble",
     "model": "xGenius",
     "note": "",
-    "log_loss": 0.8546,
-    "brier": 0.4952,
-    "rps": 0.1734,
-    "accuracy": 0.6343,
-    "n": 350
+    "log_loss": 0.8528,
+    "brier": 0.4941,
+    "rps": 0.1719,
+    "accuracy": 0.6364,
+    "n": 363
    },
    {
     "key": "ensemble_stats",
     "model": "xGenius, stats only",
     "note": "",
-    "log_loss": 0.8585,
-    "brier": 0.4978,
-    "rps": 0.1741,
-    "accuracy": 0.6486,
-    "n": 350
+    "log_loss": 0.8562,
+    "brier": 0.496,
+    "rps": 0.1723,
+    "accuracy": 0.6501,
+    "n": 363
    },
    {
     "key": "base_rate",
     "model": "Base rate",
     "note": "",
-    "log_loss": 1.0451,
-    "brier": 0.6326,
-    "rps": 0.2392,
-    "accuracy": 0.46,
-    "n": 350
+    "log_loss": 1.0457,
+    "brier": 0.6327,
+    "rps": 0.238,
+    "accuracy": 0.4628,
+    "n": 363
    }
   ]
  }
